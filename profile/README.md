@@ -13,4 +13,4 @@ Trade, price and profit tracking for the Ultimate Team football transfer market.
 | [api-tests](link-vai-aqui) | Testes de API / API tests (em breve / soon) |
 | [e2e-tests](link-vai-aqui) | Testes ponta a ponta / End-to-end tests (em breve / soon) |
 | [performance-tests](link-vai-aqui) | Testes de carga / Load tests (em breve / soon) |
-| [docs](link-vai-aqui) | Requisitos, decisões e diagramas / Requirements, decisions, diagrams (em breve / soon) |
+| [docs](https://github.com/fc-trade-manager/docs) | Requisitos, decisões e diagramas / Requirements, decisions, diagrams (em breve / soon) |
