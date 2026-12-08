@@ -11,7 +11,7 @@ Trade, price and profit tracking for the Ultimate Team football transfer market.
 | [frontend](https://github.com/fc-trade-manager/frontend) | Interface React |
 | [environment](https://github.com/fc-trade-manager/environment) | docker-compose |
 | [price-gen-script](https://github.com/fc-trade-manager/price-seed-script) | Geração de preços inicial com Python / Initial Price Gen w Python |
-| [api-testing](https://github.com/fc-trade-manager/api-testing) | Testes de API / API tests (em breve / soon) |
-| [e2e-testing](https://github.com/fc-trade-manager/e2e-testing) | Testes ponta a ponta / End-to-end tests (em breve / soon) |
-| [performance-testing](https://github.com/fc-trade-manager/performance-testing) | Testes de carga / Load tests (em breve / soon) |
-| [docs](https://github.com/fc-trade-manager/docs) | Requisitos, decisões e diagramas / Requirements, decisions, diagrams (em breve / soon) |
+| [api-testing](https://github.com/fc-trade-manager/api-testing) | Testes de API / API tests |
+| [e2e-testing](https://github.com/fc-trade-manager/e2e-testing) | Testes ponta a ponta / End-to-end tests |
+| [performance-testing](https://github.com/fc-trade-manager/performance-testing) | Testes de carga / Load tests |
+| [docs](https://github.com/fc-trade-manager/docs) | Requisitos, decisões e diagramas / Requirements, decisions, diagrams |
