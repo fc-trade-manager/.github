@@ -18,6 +18,8 @@
 
 > **Unofficial fan project.** It is not affiliated with, endorsed by or connected to Electronic Arts. The card catalog is illustrative and every price is fictional.
 
+> **The mobile version is still in an early stage.** The phone in the hero image is there for looks: the web app was built and tested mainly on desktop. Apart from the 360 px E2E checks, the mobile layout has had little testing.
+
 ---
 
 ## What it does
