@@ -20,6 +20,8 @@
 
 > **The mobile version is still in an early stage.** The phone in the hero image is there for looks: the web app was built and tested mainly on desktop. Apart from the 360 px E2E checks, the mobile layout has had little testing.
 
+> **No live demo yet.** The application is not online for now. I'm working on deploying it, and this README will get the link as soon as it's available. In the meantime, you can run the whole stack on your machine by following [Try it locally](#try-it-locally).
+
 ---
 
 ## What it does
